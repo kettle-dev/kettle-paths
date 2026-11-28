@@ -217,7 +217,7 @@ Your picture could be here!
 
 Made with [contributors-img][🖐contrib-rocks].
 
-Also see GitLab Contributors: [https://gitlab.com/pboling/kettle-paths/-/graphs/main][🚎contributors-gl]
+Also see GitLab Contributors: [https://gitlab.com/kettle-dev/kettle-paths/-/graphs/main][🚎contributors-gl]
 
 ## For Maintainers
 
@@ -277,23 +277,23 @@ release inputs while allowing Bundler's runtime reconciliation. Do not replace
 this with `BUNDLE_FROZEN=true`: frozen mode fails when Bundler needs that
 reconciliation.
 
-[📜src-gl]: https://gitlab.com/pboling/kettle-paths
+[📜src-gl]: https://gitlab.com/kettle-dev/kettle-paths
 
-[📜src-cb]: https://codeberg.org/pboling/kettle-paths
+[📜src-cb]: https://codeberg.org/kettle-dev/kettle-paths
 
-[📜src-gh]: https://github.com/pboling/kettle-paths
+[📜src-gh]: https://github.com/kettle-dev/kettle-paths
 
-[🧪build]: https://github.com/pboling/kettle-paths/actions
+[🧪build]: https://github.com/kettle-dev/kettle-paths/actions
 
-[🤝conduct]: https://github.com/pboling/kettle-paths/blob/main/CODE_OF_CONDUCT.md
+[🤝conduct]: https://github.com/kettle-dev/kettle-paths/blob/main/CODE_OF_CONDUCT.md
 
 [🖐contrib-rocks]: https://contrib.rocks
 
-[🖐contributors]: https://github.com/pboling/kettle-paths/graphs/contributors
+[🖐contributors]: https://github.com/kettle-dev/kettle-paths/graphs/contributors
 
-[🚎contributors-gl]: https://gitlab.com/pboling/kettle-paths/-/graphs/main
+[🚎contributors-gl]: https://gitlab.com/kettle-dev/kettle-paths/-/graphs/main
 
-[🖐contributors-img]: https://contrib.rocks/image?repo=pboling/kettle-paths
+[🖐contributors-img]: https://contrib.rocks/image?repo=kettle-dev/kettle-paths
 
 [💎gem-coop]: https://gem.coop
 

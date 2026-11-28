@@ -28,6 +28,8 @@ Please file a bug if you notice a violation of semantic versioning.
 
 ### Fixed
 
+- Update stale `pboling/kettle-paths` repository URLs to `kettle-dev/kettle-paths` in gemspec, kettle-jem config, docs, and metadata (#4)
+
 ### Security
 
 ## [0.1.6] - 2026-11-27
@@ -227,18 +229,18 @@ Please file a bug if you notice a violation of semantic versioning.
   legacy manual bundle install path, avoiding setup-time Bundler full-index
   failures against `gem.coop`.
 
-[Unreleased]: https://github.com/pboling/kettle-paths/compare/v0.1.6...HEAD
-[0.1.6]: https://github.com/pboling/kettle-paths/compare/v0.1.5...v0.1.6
-[0.1.6t]: https://github.com/pboling/kettle-paths/releases/tag/v0.1.6
-[0.1.5]: https://github.com/pboling/kettle-paths/compare/v0.1.4...v0.1.5
-[0.1.5t]: https://github.com/pboling/kettle-paths/releases/tag/v0.1.5
-[0.1.4]: https://github.com/pboling/kettle-paths/compare/v0.1.3...v0.1.4
-[0.1.4t]: https://github.com/pboling/kettle-paths/releases/tag/v0.1.4
-[0.1.3]: https://github.com/pboling/kettle-paths/compare/v0.1.2...v0.1.3
-[0.1.3t]: https://github.com/pboling/kettle-paths/releases/tag/v0.1.3
-[0.1.2]: https://github.com/pboling/kettle-paths/compare/v0.1.1...v0.1.2
-[0.1.2t]: https://github.com/pboling/kettle-paths/releases/tag/v0.1.2
-[0.1.1]: https://github.com/pboling/kettle-paths/compare/v0.1.0...v0.1.1
-[0.1.1t]: https://github.com/pboling/kettle-paths/releases/tag/v0.1.1
-[0.1.0]: https://github.com/pboling/kettle-paths/compare/273d282a2165fff8d910df95fba8dedec87ff154...v0.1.0
-[0.1.0t]: https://github.com/pboling/kettle-paths/releases/tag/v0.1.0
+[Unreleased]: https://github.com/kettle-dev/kettle-paths/compare/v0.1.6...HEAD
+[0.1.6]: https://github.com/kettle-dev/kettle-paths/compare/v0.1.5...v0.1.6
+[0.1.6t]: https://github.com/kettle-dev/kettle-paths/releases/tag/v0.1.6
+[0.1.5]: https://github.com/kettle-dev/kettle-paths/compare/v0.1.4...v0.1.5
+[0.1.5t]: https://github.com/kettle-dev/kettle-paths/releases/tag/v0.1.5
+[0.1.4]: https://github.com/kettle-dev/kettle-paths/compare/v0.1.3...v0.1.4
+[0.1.4t]: https://github.com/kettle-dev/kettle-paths/releases/tag/v0.1.4
+[0.1.3]: https://github.com/kettle-dev/kettle-paths/compare/v0.1.2...v0.1.3
+[0.1.3t]: https://github.com/kettle-dev/kettle-paths/releases/tag/v0.1.3
+[0.1.2]: https://github.com/kettle-dev/kettle-paths/compare/v0.1.1...v0.1.2
+[0.1.2t]: https://github.com/kettle-dev/kettle-paths/releases/tag/v0.1.2
+[0.1.1]: https://github.com/kettle-dev/kettle-paths/compare/v0.1.0...v0.1.1
+[0.1.1t]: https://github.com/kettle-dev/kettle-paths/releases/tag/v0.1.1
+[0.1.0]: https://github.com/kettle-dev/kettle-paths/compare/273d282a2165fff8d910df95fba8dedec87ff154...v0.1.0
+[0.1.0t]: https://github.com/kettle-dev/kettle-paths/releases/tag/v0.1.0

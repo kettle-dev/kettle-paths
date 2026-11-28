@@ -461,7 +461,7 @@ yard_host: "kettle-paths.galtzo.com"
 # Full URL used for gemspec metadata["homepage_uri"].
 # Defaults to https://kettle-paths.galtzo.com.
 # ENV override: KJ_HOMEPAGE_URI
-homepage_uri: "https://github.com/pboling/kettle-paths"
+homepage_uri: "https://github.com/kettle-dev/kettle-paths"
 
 # Template source inventory.
 # The packaged inventory is the canonical kettle-jem project template. It

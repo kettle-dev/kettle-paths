@@ -35,7 +35,7 @@ Gem::Specification.new do |spec|
     8.3 short names (RUNNER~1 vs runneradmin). Pure Ruby, no dependencies, so it
     can be shared across MIT and AGPL tooling.
   DESC
-  spec.homepage = "https://github.com/pboling/kettle-paths"
+  spec.homepage = "https://github.com/kettle-dev/kettle-paths"
   spec.licenses = ["MIT"]
   spec.required_ruby_version = ">= 2.4.0"
 
@@ -57,7 +57,7 @@ Gem::Specification.new do |spec|
     end
   end
 
-  spec.metadata["homepage_uri"] = "https://github.com/pboling/kettle-paths"
+  spec.metadata["homepage_uri"] = "https://github.com/kettle-dev/kettle-paths"
   spec.metadata["source_code_uri"] = "#{spec.homepage}/tree/v#{spec.version}"
   spec.metadata["changelog_uri"] = "#{spec.homepage}/blob/v#{spec.version}/CHANGELOG.md"
   spec.metadata["bug_tracker_uri"] = "#{spec.homepage}/issues"
