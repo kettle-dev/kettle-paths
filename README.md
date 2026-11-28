@@ -74,9 +74,9 @@ The _amazing_ test matrix is powered by the kettle-dev stack.
 
 | Federated [DVCS][💎d-in-dvcs] Repository | Status | Issues | PRs | Wiki | CI |
 |-------------------------------------------------|-------------------------------------------|-------------------|------------------|-----------------|----------------|
-| 🧪 [pboling/kettle-paths on GitLab][📜src-gl] | The Truth | [💚][🤝gl-issues] | [💚][🤝gl-pulls] | [💚][📜gl-wiki] | 🐭 Tiny Matrix |
-| 🧊 [pboling/kettle-paths on CodeBerg][📜src-cb] | An Ethical Mirror ([Donate][🤝cb-donate]) | [💚][🤝cb-issues] | [💚][🤝cb-pulls] | ➖ | ⭕️ No Matrix |
-| 🐙 [pboling/kettle-paths on GitHub][📜src-gh] | Another Mirror | [💚][🤝gh-issues] | [💚][🤝gh-pulls] | [💚][📜gh-wiki] | 💯 Full Matrix |
+| 🧪 [kettle-dev/kettle-paths on GitLab][📜src-gl] | The Truth | [💚][🤝gl-issues] | [💚][🤝gl-pulls] | [💚][📜gl-wiki] | 🐭 Tiny Matrix |
+| 🧊 [kettle-dev/kettle-paths on CodeBerg][📜src-cb] | An Ethical Mirror ([Donate][🤝cb-donate]) | [💚][🤝cb-issues] | [💚][🤝cb-pulls] | ➖ | ⭕️ No Matrix |
+| 🐙 [kettle-dev/kettle-paths on GitHub][📜src-gh] | Another Mirror | [💚][🤝gh-issues] | [💚][🤝gh-pulls] | [💚][📜gh-wiki] | 💯 Full Matrix |
 
 </details>
 
@@ -151,7 +151,7 @@ NOTE: [kettle-readme-backers][kettle-readme-backers] updates this list every day
 No sponsors yet. Be the first!
 <!-- OPENCOLLECTIVE-ORGANIZATIONS:END -->
 
-[kettle-readme-backers]: https://github.com/pboling/kettle-paths/blob/main/bin/kettle-readme-backers
+[kettle-readme-backers]: https://github.com/kettle-dev/kettle-paths/blob/main/bin/kettle-readme-backers
 
 ### Another way to support open-source
 
@@ -206,7 +206,7 @@ chat rooms and mailing lists agrees to follow the [![Contributor Covenant 2.1][�
 
 Made with [contributors-img][🖐contrib-rocks].
 
-Also see GitLab Contributors: [https://gitlab.com/pboling/kettle-paths/-/graphs/main][🚎contributors-gl]
+Also see GitLab Contributors: [https://gitlab.com/kettle-dev/kettle-paths/-/graphs/main][🚎contributors-gl]
 
 ## 📌 Versioning
 
@@ -237,7 +237,7 @@ See [CHANGELOG.md][📌changelog] for a list of releases.
 ## 📄 License
 
 The gem is available as open source under the terms of
-the [MIT](https://github.com/pboling/kettle-paths/blob/main/MIT.md) [![License: MIT][📄license-img]][📄license-ref].
+the [MIT](https://github.com/kettle-dev/kettle-paths/blob/main/MIT.md) [![License: MIT][📄license-img]][📄license-ref].
 
 ### © Copyright
 
@@ -310,12 +310,12 @@ Thanks for RTFM. ☺️
 [✉️ruby-forum]: https://www.rubyforum.org/tag/kettle-dev
 
 [✇bundle-group-pattern]: https://gist.github.com/pboling/4564780
-[⛳️gem-namespace]: https://github.com/pboling/kettle-paths
+[⛳️gem-namespace]: https://github.com/kettle-dev/kettle-paths
 [⛳️namespace-img]: https://img.shields.io/badge/namespace-Kettle::Paths-3C2D2D.svg?style=square&logo=ruby&logoColor=white
 [⛳️gem-name]: https://clickgems.clickhouse.com/dashboard/kettle-paths
 [⛳️name-img]: https://img.shields.io/badge/name-kettle--paths-3C2D2D.svg?style=square&logo=rubygems&logoColor=red
-[⛳️tag-img]: https://img.shields.io/github/tag/pboling/kettle-paths.svg
-[⛳️tag]: https://github.com/pboling/kettle-paths/releases
+[⛳️tag-img]: https://img.shields.io/github/tag/kettle-dev/kettle-paths.svg
+[⛳️tag]: https://github.com/kettle-dev/kettle-paths/releases
 [🚂maint-blog]: http://www.railsbling.com/tags/kettle-paths
 [🚂maint-blog-img]: https://img.shields.io/badge/blog-railsbling-0093D0.svg?style=for-the-badge&logo=rubyonrails&logoColor=orange
 [🚂maint-contact]: http://www.railsbling.com/contact
@@ -347,15 +347,15 @@ Thanks for RTFM. ☺️
 [💁🏼‍♂️peterboling]: http://www.peterboling.com
 [🚂railsbling]: http://www.railsbling.com
 [📜src-gl-img]: https://img.shields.io/badge/GitLab-FBA326?style=for-the-badge&logo=Gitlab&logoColor=orange
-[📜src-gl]: https://gitlab.com/pboling/kettle-paths
+[📜src-gl]: https://gitlab.com/kettle-dev/kettle-paths
 [📜src-cb-img]: https://img.shields.io/badge/CodeBerg-4893CC?style=for-the-badge&logo=CodeBerg&logoColor=blue
-[📜src-cb]: https://codeberg.org/pboling/kettle-paths
+[📜src-cb]: https://codeberg.org/kettle-dev/kettle-paths
 [📜src-gh-img]: https://img.shields.io/badge/GitHub-238636?style=for-the-badge&logo=GitHub&logoColor=green
-[📜src-gh]: https://github.com/pboling/kettle-paths
+[📜src-gh]: https://github.com/kettle-dev/kettle-paths
 [📜docs-cr-rd-img]: https://img.shields.io/badge/RubyDoc-Current_Release-943CD2?style=for-the-badge&logo=readthedocs&logoColor=white
 [📜docs-head-rd-img]: https://img.shields.io/badge/YARD_on_Galtzo.com-HEAD-943CD2?style=for-the-badge&logo=readthedocs&logoColor=white
-[📜gl-wiki]: https://gitlab.com/pboling/kettle-paths/-/wikis/home
-[📜gh-wiki]: https://github.com/pboling/kettle-paths/wiki
+[📜gl-wiki]: https://gitlab.com/kettle-dev/kettle-paths/-/wikis/home
+[📜gh-wiki]: https://github.com/kettle-dev/kettle-paths/wiki
 [📜gl-wiki-img]: https://img.shields.io/badge/wiki-gitlab-943CD2.svg?style=for-the-badge&logo=gitlab&logoColor=white
 [📜gh-wiki-img]: https://img.shields.io/badge/wiki-github-943CD2.svg?style=for-the-badge&logo=github&logoColor=white
 [👽dl-rank]: https://clickgems.clickhouse.com/dashboard/kettle-paths
@@ -366,48 +366,48 @@ Thanks for RTFM. ☺️
 [🏀qlty-mnti]: https://qlty.sh/gh/pboling/projects/kettle-paths/maintainability.svg
 [🏀qlty-cov]: https://qlty.sh/gh/pboling/projects/kettle-paths/metrics/code?sort=coverageRating
 [🏀qlty-covi]: https://qlty.sh/gh/pboling/projects/kettle-paths/coverage.svg
-[🏀codecov]: https://codecov.io/gh/pboling/kettle-paths
-[🏀codecovi]: https://codecov.io/gh/pboling/kettle-paths/graph/badge.svg
-[🏀coveralls]: https://coveralls.io/github/pboling/kettle-paths?branch=main
-[🏀coveralls-img]: https://coveralls.io/repos/github/pboling/kettle-paths/badge.svg?branch=main
-[🚎ruby-2.4-wf]: https://github.com/pboling/kettle-paths/actions/workflows/ruby-2.4.yml
-[🚎ruby-2.5-wf]: https://github.com/pboling/kettle-paths/actions/workflows/ruby-2.5.yml
-[🚎ruby-2.6-wf]: https://github.com/pboling/kettle-paths/actions/workflows/ruby-2.6.yml
-[🚎ruby-2.7-wf]: https://github.com/pboling/kettle-paths/actions/workflows/ruby-2.7.yml
-[🚎ruby-3.0-wf]: https://github.com/pboling/kettle-paths/actions/workflows/ruby-3.0.yml
-[🚎ruby-3.1-wf]: https://github.com/pboling/kettle-paths/actions/workflows/ruby-3.1.yml
-[🚎ruby-3.2-wf]: https://github.com/pboling/kettle-paths/actions/workflows/ruby-3.2.yml
-[🚎ruby-3.3-wf]: https://github.com/pboling/kettle-paths/actions/workflows/ruby-3.3.yml
-[🚎ruby-3.4-wf]: https://github.com/pboling/kettle-paths/actions/workflows/ruby-3.4.yml
-[🚎jruby-9.2-wf]: https://github.com/pboling/kettle-paths/actions/workflows/jruby-9.2.yml
-[🚎jruby-9.3-wf]: https://github.com/pboling/kettle-paths/actions/workflows/jruby-9.3.yml
-[🚎jruby-9.4-wf]: https://github.com/pboling/kettle-paths/actions/workflows/jruby-9.4.yml
-[🚎jruby-10.0-wf]: https://github.com/pboling/kettle-paths/actions/workflows/jruby-10.0.yml
-[🚎truby-22.3-wf]: https://github.com/pboling/kettle-paths/actions/workflows/truffleruby-22.3.yml
-[🚎truby-23.1-wf]: https://github.com/pboling/kettle-paths/actions/workflows/truffleruby-23.1.yml
-[🚎truby-24.2-wf]: https://github.com/pboling/kettle-paths/actions/workflows/truffleruby-24.2.yml
-[🚎truby-25.0-wf]: https://github.com/pboling/kettle-paths/actions/workflows/truffleruby-25.0.yml
-[🚎truby-33.0-wf]: https://github.com/pboling/kettle-paths/actions/workflows/truffleruby-33.0.yml
-[🚎2-cov-wf]: https://github.com/pboling/kettle-paths/actions/workflows/coverage.yml
-[🚎2-cov-wfi]: https://github.com/pboling/kettle-paths/actions/workflows/coverage.yml/badge.svg
-[🚎3-hd-wf]: https://github.com/pboling/kettle-paths/actions/workflows/heads.yml
-[🚎3-hd-wfi]: https://github.com/pboling/kettle-paths/actions/workflows/heads.yml/badge.svg
-[🚎5-st-wf]: https://github.com/pboling/kettle-paths/actions/workflows/style.yml
-[🚎5-st-wfi]: https://github.com/pboling/kettle-paths/actions/workflows/style.yml/badge.svg
-[🚎9-t-wf]: https://github.com/pboling/kettle-paths/actions/workflows/truffle.yml
-[🚎9-t-wfi]: https://github.com/pboling/kettle-paths/actions/workflows/truffle.yml/badge.svg
-[🚎10-j-wf]: https://github.com/pboling/kettle-paths/actions/workflows/jruby.yml
-[🚎10-j-wfi]: https://github.com/pboling/kettle-paths/actions/workflows/jruby.yml/badge.svg
-[🚎11-c-wf]: https://github.com/pboling/kettle-paths/actions/workflows/current.yml
-[🚎11-c-wfi]: https://github.com/pboling/kettle-paths/actions/workflows/current.yml/badge.svg
-[🚎12-crh-wf]: https://github.com/pboling/kettle-paths/actions/workflows/dep-heads.yml
-[🚎12-crh-wfi]: https://github.com/pboling/kettle-paths/actions/workflows/dep-heads.yml/badge.svg
-[🚎13-🔒️-wf]: https://github.com/pboling/kettle-paths/actions/workflows/locked_deps.yml
-[🚎13-🔒️-wfi]: https://github.com/pboling/kettle-paths/actions/workflows/locked_deps.yml/badge.svg
-[🚎14-🔓️-wf]: https://github.com/pboling/kettle-paths/actions/workflows/unlocked_deps.yml
-[🚎14-🔓️-wfi]: https://github.com/pboling/kettle-paths/actions/workflows/unlocked_deps.yml/badge.svg
-[🚎15-🪪-wf]: https://github.com/pboling/kettle-paths/actions/workflows/license-eye.yml
-[🚎15-🪪-wfi]: https://github.com/pboling/kettle-paths/actions/workflows/license-eye.yml/badge.svg
+[🏀codecov]: https://codecov.io/gh/kettle-dev/kettle-paths
+[🏀codecovi]: https://codecov.io/gh/kettle-dev/kettle-paths/graph/badge.svg
+[🏀coveralls]: https://coveralls.io/github/kettle-dev/kettle-paths?branch=main
+[🏀coveralls-img]: https://coveralls.io/repos/github/kettle-dev/kettle-paths/badge.svg?branch=main
+[🚎ruby-2.4-wf]: https://github.com/kettle-dev/kettle-paths/actions/workflows/ruby-2.4.yml
+[🚎ruby-2.5-wf]: https://github.com/kettle-dev/kettle-paths/actions/workflows/ruby-2.5.yml
+[🚎ruby-2.6-wf]: https://github.com/kettle-dev/kettle-paths/actions/workflows/ruby-2.6.yml
+[🚎ruby-2.7-wf]: https://github.com/kettle-dev/kettle-paths/actions/workflows/ruby-2.7.yml
+[🚎ruby-3.0-wf]: https://github.com/kettle-dev/kettle-paths/actions/workflows/ruby-3.0.yml
+[🚎ruby-3.1-wf]: https://github.com/kettle-dev/kettle-paths/actions/workflows/ruby-3.1.yml
+[🚎ruby-3.2-wf]: https://github.com/kettle-dev/kettle-paths/actions/workflows/ruby-3.2.yml
+[🚎ruby-3.3-wf]: https://github.com/kettle-dev/kettle-paths/actions/workflows/ruby-3.3.yml
+[🚎ruby-3.4-wf]: https://github.com/kettle-dev/kettle-paths/actions/workflows/ruby-3.4.yml
+[🚎jruby-9.2-wf]: https://github.com/kettle-dev/kettle-paths/actions/workflows/jruby-9.2.yml
+[🚎jruby-9.3-wf]: https://github.com/kettle-dev/kettle-paths/actions/workflows/jruby-9.3.yml
+[🚎jruby-9.4-wf]: https://github.com/kettle-dev/kettle-paths/actions/workflows/jruby-9.4.yml
+[🚎jruby-10.0-wf]: https://github.com/kettle-dev/kettle-paths/actions/workflows/jruby-10.0.yml
+[🚎truby-22.3-wf]: https://github.com/kettle-dev/kettle-paths/actions/workflows/truffleruby-22.3.yml
+[🚎truby-23.1-wf]: https://github.com/kettle-dev/kettle-paths/actions/workflows/truffleruby-23.1.yml
+[🚎truby-24.2-wf]: https://github.com/kettle-dev/kettle-paths/actions/workflows/truffleruby-24.2.yml
+[🚎truby-25.0-wf]: https://github.com/kettle-dev/kettle-paths/actions/workflows/truffleruby-25.0.yml
+[🚎truby-33.0-wf]: https://github.com/kettle-dev/kettle-paths/actions/workflows/truffleruby-33.0.yml
+[🚎2-cov-wf]: https://github.com/kettle-dev/kettle-paths/actions/workflows/coverage.yml
+[🚎2-cov-wfi]: https://github.com/kettle-dev/kettle-paths/actions/workflows/coverage.yml/badge.svg
+[🚎3-hd-wf]: https://github.com/kettle-dev/kettle-paths/actions/workflows/heads.yml
+[🚎3-hd-wfi]: https://github.com/kettle-dev/kettle-paths/actions/workflows/heads.yml/badge.svg
+[🚎5-st-wf]: https://github.com/kettle-dev/kettle-paths/actions/workflows/style.yml
+[🚎5-st-wfi]: https://github.com/kettle-dev/kettle-paths/actions/workflows/style.yml/badge.svg
+[🚎9-t-wf]: https://github.com/kettle-dev/kettle-paths/actions/workflows/truffle.yml
+[🚎9-t-wfi]: https://github.com/kettle-dev/kettle-paths/actions/workflows/truffle.yml/badge.svg
+[🚎10-j-wf]: https://github.com/kettle-dev/kettle-paths/actions/workflows/jruby.yml
+[🚎10-j-wfi]: https://github.com/kettle-dev/kettle-paths/actions/workflows/jruby.yml/badge.svg
+[🚎11-c-wf]: https://github.com/kettle-dev/kettle-paths/actions/workflows/current.yml
+[🚎11-c-wfi]: https://github.com/kettle-dev/kettle-paths/actions/workflows/current.yml/badge.svg
+[🚎12-crh-wf]: https://github.com/kettle-dev/kettle-paths/actions/workflows/dep-heads.yml
+[🚎12-crh-wfi]: https://github.com/kettle-dev/kettle-paths/actions/workflows/dep-heads.yml/badge.svg
+[🚎13-🔒️-wf]: https://github.com/kettle-dev/kettle-paths/actions/workflows/locked_deps.yml
+[🚎13-🔒️-wfi]: https://github.com/kettle-dev/kettle-paths/actions/workflows/locked_deps.yml/badge.svg
+[🚎14-🔓️-wf]: https://github.com/kettle-dev/kettle-paths/actions/workflows/unlocked_deps.yml
+[🚎14-🔓️-wfi]: https://github.com/kettle-dev/kettle-paths/actions/workflows/unlocked_deps.yml/badge.svg
+[🚎15-🪪-wf]: https://github.com/kettle-dev/kettle-paths/actions/workflows/license-eye.yml
+[🚎15-🪪-wfi]: https://github.com/kettle-dev/kettle-paths/actions/workflows/license-eye.yml/badge.svg
 [💎ruby-2.4i]: https://img.shields.io/badge/Ruby-2.4-DF00CA?style=for-the-badge&logo=ruby&logoColor=white
 [💎ruby-2.5i]: https://img.shields.io/badge/Ruby-2.5-DF00CA?style=for-the-badge&logo=ruby&logoColor=white
 [💎ruby-2.6i]: https://img.shields.io/badge/Ruby-2.6-DF00CA?style=for-the-badge&logo=ruby&logoColor=white
@@ -431,38 +431,38 @@ Thanks for RTFM. ☺️
 [💎jruby-10.0i]: https://img.shields.io/badge/JRuby-10.0-FBE742?style=for-the-badge&logo=ruby&logoColor=red
 [💎jruby-c-i]: https://img.shields.io/badge/JRuby-current-FBE742?style=for-the-badge&logo=ruby&logoColor=green
 [💎jruby-headi]: https://img.shields.io/badge/JRuby-HEAD-FBE742?style=for-the-badge&logo=ruby&logoColor=blue
-[🤝gh-issues]: https://github.com/pboling/kettle-paths/issues
-[🤝gh-pulls]: https://github.com/pboling/kettle-paths/pulls
-[🤝gl-issues]: https://gitlab.com/pboling/kettle-paths/-/issues
-[🤝gl-pulls]: https://gitlab.com/pboling/kettle-paths/-/merge_requests
-[🤝cb-issues]: https://codeberg.org/pboling/kettle-paths/issues
-[🤝cb-pulls]: https://codeberg.org/pboling/kettle-paths/pulls
+[🤝gh-issues]: https://github.com/kettle-dev/kettle-paths/issues
+[🤝gh-pulls]: https://github.com/kettle-dev/kettle-paths/pulls
+[🤝gl-issues]: https://gitlab.com/kettle-dev/kettle-paths/-/issues
+[🤝gl-pulls]: https://gitlab.com/kettle-dev/kettle-paths/-/merge_requests
+[🤝cb-issues]: https://codeberg.org/kettle-dev/kettle-paths/issues
+[🤝cb-pulls]: https://codeberg.org/kettle-dev/kettle-paths/pulls
 [🤝cb-donate]: https://donate.codeberg.org/
-[🤝contributing]: https://github.com/pboling/kettle-paths/blob/main/CONTRIBUTING.md
-[🏀codecov-g]: https://codecov.io/gh/pboling/kettle-paths/graph/badge.svg
+[🤝contributing]: https://github.com/kettle-dev/kettle-paths/blob/main/CONTRIBUTING.md
+[🏀codecov-g]: https://codecov.io/gh/kettle-dev/kettle-paths/graph/badge.svg
 [🖐contrib-rocks]: https://contrib.rocks
-[🖐contributors]: https://github.com/pboling/kettle-paths/graphs/contributors
-[🖐contributors-img]: https://contrib.rocks/image?repo=pboling/kettle-paths
-[🚎contributors-gl]: https://gitlab.com/pboling/kettle-paths/-/graphs/main
-[🪇conduct]: https://github.com/pboling/kettle-paths/blob/main/CODE_OF_CONDUCT.md
+[🖐contributors]: https://github.com/kettle-dev/kettle-paths/graphs/contributors
+[🖐contributors-img]: https://contrib.rocks/image?repo=kettle-dev/kettle-paths
+[🚎contributors-gl]: https://gitlab.com/kettle-dev/kettle-paths/-/graphs/main
+[🪇conduct]: https://github.com/kettle-dev/kettle-paths/blob/main/CODE_OF_CONDUCT.md
 [🪇conduct-img]: https://img.shields.io/badge/Contributor_Covenant-2.1-259D6C.svg
 [📌pvc]: http://guides.rubygems.org/patterns/#pessimistic-version-constraint
 [📌semver]: https://semver.org/spec/v2.0.0.html
 [📌semver-img]: https://img.shields.io/badge/semver-2.0.0-259D6C.svg?style=flat
 [📌semver-breaking]: https://github.com/semver/semver/issues/716#issuecomment-869336139
 [📌major-versions-not-sacred]: https://tom.preston-werner.com/2022/05/23/major-version-numbers-are-not-sacred.html
-[📌changelog]: https://github.com/pboling/kettle-paths/blob/main/CHANGELOG.md
+[📌changelog]: https://github.com/kettle-dev/kettle-paths/blob/main/CHANGELOG.md
 [📗keep-changelog]: https://keepachangelog.com/en/1.0.0/
 [📗keep-changelog-img]: https://img.shields.io/badge/keep--a--changelog-1.0.0-34495e.svg?style=flat
 [📌gitmoji]: https://gitmoji.dev
 [📌gitmoji-img]: https://img.shields.io/badge/gitmoji_commits-%20%F0%9F%98%9C%20%F0%9F%98%8D-34495e.svg?style=flat-square
 [🧮kloc]: https://www.youtube.com/watch?v=dQw4w9WgXcQ
 [🧮kloc-img]: https://img.shields.io/badge/KLOC-0.104-FFDD67.svg?style=for-the-badge&logo=YouTube&logoColor=blue
-[🔐security]: https://github.com/pboling/kettle-paths/blob/main/SECURITY.md
+[🔐security]: https://github.com/kettle-dev/kettle-paths/blob/main/SECURITY.md
 [🔐security-img]: https://img.shields.io/badge/security-policy-259D6C.svg?style=flat
 [📄copyright-notice-explainer]: https://opensource.stackexchange.com/questions/5778/why-do-licenses-such-as-the-mit-license-specify-a-single-year
 [📄license]: LICENSE.md
-[📄license-ref]: https://github.com/pboling/kettle-paths/blob/main/MIT.md
+[📄license-ref]: https://github.com/kettle-dev/kettle-paths/blob/main/MIT.md
 [📄license-img]: https://img.shields.io/badge/License-MIT-259D6C.svg
 [📄license-compat]: https://www.apache.org/legal/resolved.html#category-a
 [📄license-compat-img]: https://img.shields.io/badge/Apache_Compatible:_Category_A-%E2%9C%93-259D6C.svg?style=flat&logo=Apache
@@ -472,7 +472,7 @@ Thanks for RTFM. ☺️
 [🚎yard-current]: http://rubydoc.info/gems/kettle-paths
 [🚎yard-head]: https://kettle-paths.galtzo.com
 [💎stone_checksums]: https://github.com/galtzo-floss/stone_checksums
-[💎SHA_checksums]: https://gitlab.com/pboling/kettle-paths/-/tree/main/checksums
+[💎SHA_checksums]: https://gitlab.com/kettle-dev/kettle-paths/-/tree/main/checksums
 [💎rlts]: https://github.com/rubocop-lts/rubocop-lts
 [💎rlts-img]: https://img.shields.io/badge/code_style_&_linting-rubocop--lts-34495e.svg?plastic&logo=ruby&logoColor=white
 [💎appraisal2]: https://github.com/appraisal-rb/appraisal2
@@ -484,8 +484,8 @@ Thanks for RTFM. ☺️
 |---|---|
 | Package | kettle-paths |
 | Description | Path helpers that compare two filesystem paths by identity (inode / file<br>index) rather than by string, so a directory spelled two valid ways still<br>compares equal: symlinked ancestors (/home/x vs /var/home/x) and Windows<br>8.3 short names (RUNNER~1 vs runneradmin). Pure Ruby, no dependencies, so it<br>can be shared across MIT and AGPL tooling. |
-| Homepage | https://github.com/pboling/kettle-paths |
-| Source | https://github.com/pboling/kettle-paths |
+| Homepage | https://github.com/kettle-dev/kettle-paths |
+| Source | https://github.com/kettle-dev/kettle-paths |
 | License | `MIT` |
 | Funding | https://github.com/sponsors/pboling, https://ko-fi.com/pboling, https://liberapay.com/pboling/donate, https://opencollective.com/kettle-dev, https://thanks.dev/u/gh/pboling, https://www.buymeacoffee.com/pboling |
 <!-- kettle-jem:metadata:end -->

@@ -3,7 +3,7 @@
 This project is made available under the following license.
 Choose the option that best fits your use case:
 
-- [MIT](https://github.com/pboling/kettle-paths/blob/main/MIT.md)
+- [MIT](https://github.com/kettle-dev/kettle-paths/blob/main/MIT.md)
 
 ## Copyright Notice
 
