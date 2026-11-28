@@ -28,9 +28,18 @@ Please file a bug if you notice a violation of semantic versioning.
 
 ### Fixed
 
-- Update stale `pboling/kettle-paths` repository URLs to `kettle-dev/kettle-paths` in gemspec, kettle-jem config, docs, and metadata (#4)
-
 ### Security
+
+## [0.1.7] - 2026-11-28
+
+- TAG: [v0.1.7][0.1.7t]
+- COVERAGE: 96.15% -- 100/104 lines in 2 files
+- BRANCH COVERAGE: 82.50% -- 33/40 branches in 2 files
+- 90.91% documented
+
+### Fixed
+
+- Update stale `pboling/kettle-paths` repository URLs to `kettle-dev/kettle-paths` in gemspec, kettle-jem config, docs, and metadata (#4)
 
 ## [0.1.6] - 2026-11-27
 
@@ -229,7 +238,9 @@ Please file a bug if you notice a violation of semantic versioning.
   legacy manual bundle install path, avoiding setup-time Bundler full-index
   failures against `gem.coop`.
 
-[Unreleased]: https://github.com/kettle-dev/kettle-paths/compare/v0.1.6...HEAD
+[Unreleased]: https://github.com/kettle-dev/kettle-paths/compare/v0.1.7...HEAD
+[0.1.7]: https://github.com/kettle-dev/kettle-paths/compare/v0.1.6...v0.1.7
+[0.1.7t]: https://github.com/kettle-dev/kettle-paths/releases/tag/v0.1.7
 [0.1.6]: https://github.com/kettle-dev/kettle-paths/compare/v0.1.5...v0.1.6
 [0.1.6t]: https://github.com/kettle-dev/kettle-paths/releases/tag/v0.1.6
 [0.1.5]: https://github.com/kettle-dev/kettle-paths/compare/v0.1.4...v0.1.5
