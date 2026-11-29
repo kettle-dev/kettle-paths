@@ -1,4 +1,4 @@
-<a href="https://github.com/pboling"><img alt="pboling Logo by GitHub" src="https://github.com/pboling.png?size=192" width="14%" align="right"/></a>
+<a href="https://github.com/kettle-dev"><img alt="kettle-dev Logo by GitHub" src="https://github.com/kettle-dev.png?size=192" width="14%" align="right"/></a>
 
 # 🛤️ Kettle::Paths
 
@@ -6,27 +6,102 @@
 
 `if ci_badges.map(&:color).detect { it != "green"}` ☝️ [let me know on Discord][✉️discord-invite] or [RubyForum][✉️ruby-forum], as I may have missed the notification.
 
----
-
 `if ci_badges.map(&:color).all? { it == "green"}` 👇️ send money so I can do more of this. FLOSS maintenance is now my full-time job.
 
 [![OpenCollective Backers][🖇osc-backers-i]][🖇osc-backers] [![OpenCollective Sponsors][🖇osc-sponsors-i]][🖇osc-sponsors] [![Sponsor Me on Github][🖇sponsor-img]][🖇sponsor] [![Liberapay Goal Progress][⛳liberapay-img]][⛳liberapay] [![Donate on PayPal][🖇paypal-img]][🖇paypal] [![Buy me a coffee][🖇buyme-small-img]][🖇buyme] [![Donate at ko-fi.com][🖇kofi-img]][🖇kofi]
 
-<details markdown="1">
- <summary>👣 How will this project approach the September 2025 hostile takeover of RubyGems? 🚑️</summary>
-
-I've summarized my thoughts in [this blog post](https://dev.to/galtzo/hostile-takeover-of-rubygems-my-thoughts-5hlo).
-
-</details>
+<!-- kettle-sponsors:shields:start -->
+<!-- kettle-sponsors:shields:end -->
 
 ## 🌻 Synopsis <a href="https://discord.gg/3qme4XHNKN"><img alt="Galtzo FLOSS Logo by Aboling0, CC BY-SA 4.0" src="https://logos.galtzo.com/assets/images/galtzo-floss/avatar-128px.svg" width="8%" align="right"/></a> <a href="https://ruby-toolbox.com"><img alt="ruby-lang Logo, Yukihiro Matsumoto, Ruby Visual Identity Team, CC BY-SA 2.5" src="https://logos.galtzo.com/assets/images/ruby-lang/avatar-128px.svg" width="8%" align="right"/></a>
+
+## ✨ Installation
+
+Install the gem and add to the application's Gemfile by executing:
+
+```console
+bundle add kettle-paths
+```
+
+If bundler is not being used to manage dependencies, install the gem by executing:
+
+```console
+gem install kettle-paths
+```
+
+## ⚙️ Configuration
+
+## 🔧 Basic Usage
+
+TODO: Write usage instructions here
+
+## 🦷 FLOSS Funding
+
+While kettle-dev tools are free software and will always be, the project would benefit immensely from some funding.
+Raising a monthly budget of... "dollars" would make the project more sustainable.
+
+We welcome both individual and corporate sponsors! We also offer a
+wide array of funding channels to account for your preferences.
+Currently, [Open Collective][🖇osc] is our preferred funding platform.
+
+### Corporate Sponsorship
+
+<!-- kettle-sponsors:cards:start -->
+<!-- kettle-sponsors:cards:end -->
+
+**If you're working in a company that's making significant use of kettle-dev tools we'd
+appreciate it if you suggest to your company to become a kettle-dev sponsor.**
+
+### Individual Support
+
+You can support the development of kettle-dev tools via
+[GitHub Sponsors][🖇sponsor],
+[Liberapay][⛳liberapay],
+[Open Collective][🖇osc],
+and [PayPal][🖇paypal].
+
+### Open Collective for Individuals
+
+Support us with a monthly donation and help us continue our activities. [[Become a backer](https://opencollective.com/kettle-dev#backer)]
+
+NOTE: [kettle-readme-backers][kettle-readme-backers] updates this list every day, automatically.
+
+<!-- OPENCOLLECTIVE-INDIVIDUALS:START -->
+No backers yet. Be the first!
+<!-- OPENCOLLECTIVE-INDIVIDUALS:END -->
+
+### Open Collective for Organizations
+
+Become a sponsor and get your logo on our README on GitHub with a link to your site. [[Become a sponsor](https://opencollective.com/kettle-dev#sponsor)]
+
+NOTE: [kettle-readme-backers][kettle-readme-backers] updates this list every day, automatically.
+
+<!-- OPENCOLLECTIVE-ORGANIZATIONS:START -->
+No sponsors yet. Be the first!
+<!-- OPENCOLLECTIVE-ORGANIZATIONS:END -->
+
+[kettle-readme-backers]: https://github.com/kettle-dev/kettle-paths/blob/main/bin/kettle-readme-backers
+
+### Another way to support open-source
+
+I’m driven by a passion to foster a thriving open-source community – a space where people can tackle complex problems, no matter how small. Revitalizing libraries that have fallen into disrepair, and building new libraries focused on solving real-world challenges, are my passions. Maintainers have teeth and need to pay their dentists; after getting laid off in an RIF, I began spending most of my time building open source tools full-time. Your support significantly aids my efforts to provide for my family (including health insurance) and my farm (11 🐔 chickens, 2 🐶 dogs, 3 🐰 rabbits, 8 🐈‍ cats).
+
+If you work at a company that uses my work, please encourage them to support me as a corporate sponsor. My work on gems you use might show up in `bundle fund`.
+
+I’m developing a new library, [floss_funding][🖇floss-funding-gem], designed to empower open-source developers like myself to get paid for the work we do, in a sustainable way. Please give it a look.
+
+**[Floss-Funding.dev][🖇floss-funding.dev]: 👉️ No network calls. 👉️ No tracking. 👉️ No oversight. 👉️ Minimal crypto hashing. 💡 Easily disabled nags**
+
+To join the community or get help, use the RubyForum or Discord. You can send support with the sponsor buttons at the end of this README.
+
+[![Ruby Users Forum][✉️ruby-forum-img]][✉️ruby-forum] [![Live Chat on Discord][✉️discord-invite-img-ftb]][✉️discord-invite]
 
 ## 💡 Info you can shake a stick at
 
 | Tokens to Remember | [![Gem name][⛳️name-img]][⛳️gem-name] [![Gem namespace][⛳️namespace-img]][⛳️gem-namespace] |
 |-------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Works with JRuby | [![JRuby 9.2 Compat][💎jruby-9.2i]][🚎jruby-9.2-wf] [![JRuby 9.3 Compat][💎jruby-9.3i]][🚎jruby-9.3-wf] <br/> [![JRuby 9.4 Compat][💎jruby-9.4i]][🚎jruby-9.4-wf] [![JRuby 10.0 Compat][💎jruby-10.0i]][🚎jruby-10.0-wf] [![JRuby current Compat][💎jruby-c-i]][🚎10-j-wf] [![JRuby HEAD Compat][💎jruby-headi]][🚎3-hd-wf]|
-| Works with Truffle Ruby | [![Truffle Ruby 22.3 Compat][💎truby-22.3i]][🚎truby-22.3-wf] [![Truffle Ruby 23.1 Compat][💎truby-23.1i]][🚎truby-23.1-wf] <br/> [![Truffle Ruby 24.2 Compat][💎truby-24.2i]][🚎truby-24.2-wf] [![Truffle Ruby 25.0 Compat][💎truby-25.0i]][🚎truby-25.0-wf] [![Truffle Ruby 33.0 Compat][💎truby-33.0i]][🚎truby-33.0-wf] [![Truffle Ruby current Compat][💎truby-c-i]][🚎9-t-wf]|
+| Works with JRuby | [![JRuby 10.0 Compat][💎jruby-10.0i]][🚎jruby-10.0-wf] [![JRuby current Compat][💎jruby-c-i]][🚎10-j-wf] [![JRuby HEAD Compat][💎jruby-headi]][🚎3-hd-wf]|
+| Works with Truffle Ruby | [![Truffle Ruby 33.0 Compat][💎truby-33.0i]][🚎truby-33.0-wf] [![Truffle Ruby current Compat][💎truby-c-i]][🚎9-t-wf]|
 | Works with MRI Ruby 4 | [![Ruby current Compat][💎ruby-c-i]][🚎11-c-wf] [![Ruby HEAD Compat][💎ruby-headi]][🚎3-hd-wf]|
 | Works with MRI Ruby 3 | [![Ruby 3.0 Compat][💎ruby-3.0i]][🚎ruby-3.0-wf] [![Ruby 3.1 Compat][💎ruby-3.1i]][🚎ruby-3.1-wf] [![Ruby 3.2 Compat][💎ruby-3.2i]][🚎ruby-3.2-wf] [![Ruby 3.3 Compat][💎ruby-3.3i]][🚎ruby-3.3-wf] [![Ruby 3.4 Compat][💎ruby-3.4i]][🚎ruby-3.4-wf]|
 | Works with MRI Ruby 2 | [![Ruby 2.4 Compat][💎ruby-2.4i]][🚎ruby-2.4-wf] [![Ruby 2.5 Compat][💎ruby-2.5i]][🚎ruby-2.5-wf] [![Ruby 2.6 Compat][💎ruby-2.6i]][🚎ruby-2.6-wf] [![Ruby 2.7 Compat][💎ruby-2.7i]][🚎ruby-2.7-wf]|
@@ -43,7 +118,7 @@ I've summarized my thoughts in [this blog post](https://dev.to/galtzo/hostile-ta
 The gem's declared runtime compatibility floor is MRI Ruby 2.4.0+, with concordant releases of JRuby and TruffleRuby.
 CI workflows and Appraisals are generated for MRI Ruby 2.4+.
 The current MRI CI lane runs on Linux and macOS.
-The test floor is configured by `ruby.test_minimum` in `.kettle-jem.yml`.
+The test floor is configured by `ruby.test_minimum` in `.structuredmerge/kettle-jem.yml`.
 When it is higher than the runtime floor, older runtime-compatible Rubies are
 not covered by the generated CI or Appraisal matrix.
 
@@ -80,7 +155,18 @@ The _amazing_ test matrix is powered by the kettle-dev stack.
 
 </details>
 
+<details markdown="1">
+ <summary>👣 How will this project approach the September 2025 hostile takeover of RubyGems? 🚑️</summary>
+
+I've summarized my thoughts in [this blog post](https://dev.to/galtzo/hostile-takeover-of-rubygems-my-thoughts-5hlo).
+
+</details>
+
 ### Enterprise Support
+
+[![Lifted through Tidelift](https://tidelift.com/badges/package/rubygems/kettle-paths)][🏙️entsup-tidelift-sonar]
+
+Lifted through Tidelift, part of [Sonar][🏙️entsup-tidelift-sonar].
 
 For enterprise support from the maintainer, use [Upwork][👨🏼‍🏫expsup-upwork] or [CodeMentor][👨🏼‍🏫expsup-codementor].
 
@@ -88,82 +174,6 @@ Other support channels:
 
 - [![Ruby Users Forum][✉️ruby-forum-img]][✉️ruby-forum]
 - [![Live Chat on Discord][✉️discord-invite-img-ftb]][✉️discord-invite]
-
-## ✨ Installation
-
-Install the gem and add to the application's Gemfile by executing:
-
-```console
-bundle add kettle-paths
-```
-
-If bundler is not being used to manage dependencies, install the gem by executing:
-
-```console
-gem install kettle-paths
-```
-
-## ⚙️ Configuration
-
-## 🔧 Basic Usage
-
-TODO: Write usage instructions here
-
-## 🦷 FLOSS Funding
-
-While pboling tools are free software and will always be, the project would benefit immensely from some funding.
-Raising a monthly budget of... "dollars" would make the project more sustainable.
-
-We welcome both individual and corporate sponsors! We also offer a
-wide array of funding channels to account for your preferences.
-Currently, [Open Collective][🖇osc] is our preferred funding platform.
-
-### Corporate Sponsorship
-
-**If you're working in a company that's making significant use of pboling tools we'd
-appreciate it if you suggest to your company to become a pboling sponsor.**
-
-### Individual Support
-
-You can support the development of pboling tools via
-[GitHub Sponsors][🖇sponsor],
-[Liberapay][⛳liberapay],
-[Open Collective][🖇osc],
-and [PayPal][🖇paypal].
-
-### Open Collective for Individuals
-
-Support us with a monthly donation and help us continue our activities. [[Become a backer](https://opencollective.com/kettle-dev#backer)]
-
-NOTE: [kettle-readme-backers][kettle-readme-backers] updates this list every day, automatically.
-
-<!-- OPENCOLLECTIVE-INDIVIDUALS:START -->
-No backers yet. Be the first!
-<!-- OPENCOLLECTIVE-INDIVIDUALS:END -->
-
-### Open Collective for Organizations
-
-Become a sponsor and get your logo on our README on GitHub with a link to your site. [[Become a sponsor](https://opencollective.com/kettle-dev#sponsor)]
-
-NOTE: [kettle-readme-backers][kettle-readme-backers] updates this list every day, automatically.
-
-<!-- OPENCOLLECTIVE-ORGANIZATIONS:START -->
-No sponsors yet. Be the first!
-<!-- OPENCOLLECTIVE-ORGANIZATIONS:END -->
-
-[kettle-readme-backers]: https://github.com/kettle-dev/kettle-paths/blob/main/bin/kettle-readme-backers
-
-### Another way to support open-source
-
-I’m driven by a passion to foster a thriving open-source community – a space where people can tackle complex problems, no matter how small. Revitalizing libraries that have fallen into disrepair, and building new libraries focused on solving real-world challenges, are my passions. I was recently affected by layoffs, and the tech jobs market is unwelcoming. I’m reaching out here because your support would significantly aid my efforts to provide for my family, and my farm (11 🐔 chickens, 2 🐶 dogs, 3 🐰 rabbits, 8 🐈‍ cats).
-
-If you work at a company that uses my work, please encourage them to support me as a corporate sponsor. My work on gems you use might show up in `bundle fund`.
-
-I’m developing a new library, [floss_funding][🖇floss-funding-gem], designed to empower open-source developers like myself to get paid for the work we do, in a sustainable way. Please give it a look.
-
-**[Floss-Funding.dev][🖇floss-funding.dev]: 👉️ No network calls. 👉️ No tracking. 👉️ No oversight. 👉️ Minimal crypto hashing. 💡 Easily disabled nags**
-
-[![OpenCollective Backers][🖇osc-backers-i]][🖇osc-backers] [![OpenCollective Sponsors][🖇osc-sponsors-i]][🖇osc-sponsors] [![Sponsor Me on Github][🖇sponsor-img]][🖇sponsor] [![Liberapay Goal Progress][⛳liberapay-img]][⛳liberapay] [![Donate on PayPal][🖇paypal-img]][🖇paypal] [![Buy me a coffee][🖇buyme-small-img]][🖇buyme] [![Donate to my FLOSS efforts at ko-fi.com][🖇kofi-img]][🖇kofi]
 
 ## 🔐 Security
 
@@ -250,27 +260,13 @@ See [LICENSE.md][📄license] for the official copyright notice.
 
 </details>
 
-## 🤑 A request for help
-
-Maintainers have teeth and need to pay their dentists.
-After getting laid off in an RIF in March, and encountering difficulty finding a new one,
-I began spending most of my time building open source tools.
-I'm hoping to be able to pay for my kids' health insurance this month,
-so if you value the work I am doing, I need your support.
-Please consider sponsoring me or the project.
-
-To join the community or get help, use the RubyForum or Discord.
-
-[![Ruby Users Forum][✉️ruby-forum-img]][✉️ruby-forum]
-[![Live Chat on Discord][✉️discord-invite-img-ftb]][✉️discord-invite]
-
-To say "thanks!" ☝️ Join the community or 👇️ send money.
-
-[![Sponsor kettle-dev/kettle-paths on Open Source Collective][🖇osc-all-bottom-img]][🖇osc] 💌 [![Sponsor me on GitHub Sponsors][🖇sponsor-bottom-img]][🖇sponsor] 💌 [![Sponsor me on Liberapay][⛳liberapay-bottom-img]][⛳liberapay] 💌 [![Donate on PayPal][🖇paypal-bottom-img]][🖇paypal]
-
 ### Please give the project a star ⭐ ♥.
 
 Many parts of this project are actively managed by a [kettle-jem](https://github.com/structuredmerge/structuredmerge-ruby/tree/main/gems/kettle-jem) smart template utilizing [StructuredMerge.org](https://structuredmerge.org) merge contracts.
+
+If this project helps you, please consider supporting the maintainer. This is not gated on the project's license; it appears in every README:
+
+[![Sponsor kettle-dev/kettle-paths on Open Source Collective][🖇osc-all-bottom-img]][🖇osc] 💌 [![Sponsor me on GitHub Sponsors][🖇sponsor-bottom-img]][🖇sponsor] 💌 [![Sponsor me on Liberapay][⛳liberapay-bottom-img]][⛳liberapay] 💌 [![Donate on PayPal][🖇paypal-bottom-img]][🖇paypal] 💌 [![Buy me a coffee][🖇buyme-small-img]][🖇buyme] 💌 [![Donate at ko-fi.com][🖇kofi-img]][🖇kofi]
 
 Thanks for RTFM. ☺️
 
@@ -340,6 +336,7 @@ Thanks for RTFM. ☺️
 [💖🐙hub]: https://github.org/pboling
 [💖🛖hut]: https://sr.ht/~galtzo/
 [💖🧪lab]: https://gitlab.com/pboling
+[🏙️entsup-tidelift-sonar]: https://blog.tidelift.com/tidelift-joins-sonar
 [👨🏼‍🏫expsup-upwork]: https://www.upwork.com/freelancers/~014942e9b056abdf86?mp_source=share
 [👨🏼‍🏫expsup-upwork-img]: https://img.shields.io/badge/UpWork-13544E?style=for-the-badge&logo=Upwork&logoColor=white
 [👨🏼‍🏫expsup-codementor]: https://www.codementor.io/peterboling?utm_source=github&utm_medium=button&utm_term=peterboling&utm_campaign=github
@@ -362,10 +359,10 @@ Thanks for RTFM. ☺️
 [👽dl-ranki]: https://img.shields.io/gem/dt/kettle-paths.svg
 [👽version]: https://clickgems.clickhouse.com/dashboard/kettle-paths
 [👽versioni]: https://img.shields.io/gem/v/kettle-paths.svg
-[🏀qlty-mnt]: https://qlty.sh/gh/pboling/projects/kettle-paths
-[🏀qlty-mnti]: https://qlty.sh/gh/pboling/projects/kettle-paths/maintainability.svg
-[🏀qlty-cov]: https://qlty.sh/gh/pboling/projects/kettle-paths/metrics/code?sort=coverageRating
-[🏀qlty-covi]: https://qlty.sh/gh/pboling/projects/kettle-paths/coverage.svg
+[🏀qlty-mnt]: https://qlty.sh/gh/kettle-dev/projects/kettle-paths
+[🏀qlty-mnti]: https://qlty.sh/gh/kettle-dev/projects/kettle-paths/maintainability.svg
+[🏀qlty-cov]: https://qlty.sh/gh/kettle-dev/projects/kettle-paths/metrics/code?sort=coverageRating
+[🏀qlty-covi]: https://qlty.sh/gh/kettle-dev/projects/kettle-paths/coverage.svg
 [🏀codecov]: https://codecov.io/gh/kettle-dev/kettle-paths
 [🏀codecovi]: https://codecov.io/gh/kettle-dev/kettle-paths/graph/badge.svg
 [🏀coveralls]: https://coveralls.io/github/kettle-dev/kettle-paths?branch=main
@@ -379,14 +376,7 @@ Thanks for RTFM. ☺️
 [🚎ruby-3.2-wf]: https://github.com/kettle-dev/kettle-paths/actions/workflows/ruby-3.2.yml
 [🚎ruby-3.3-wf]: https://github.com/kettle-dev/kettle-paths/actions/workflows/ruby-3.3.yml
 [🚎ruby-3.4-wf]: https://github.com/kettle-dev/kettle-paths/actions/workflows/ruby-3.4.yml
-[🚎jruby-9.2-wf]: https://github.com/kettle-dev/kettle-paths/actions/workflows/jruby-9.2.yml
-[🚎jruby-9.3-wf]: https://github.com/kettle-dev/kettle-paths/actions/workflows/jruby-9.3.yml
-[🚎jruby-9.4-wf]: https://github.com/kettle-dev/kettle-paths/actions/workflows/jruby-9.4.yml
 [🚎jruby-10.0-wf]: https://github.com/kettle-dev/kettle-paths/actions/workflows/jruby-10.0.yml
-[🚎truby-22.3-wf]: https://github.com/kettle-dev/kettle-paths/actions/workflows/truffleruby-22.3.yml
-[🚎truby-23.1-wf]: https://github.com/kettle-dev/kettle-paths/actions/workflows/truffleruby-23.1.yml
-[🚎truby-24.2-wf]: https://github.com/kettle-dev/kettle-paths/actions/workflows/truffleruby-24.2.yml
-[🚎truby-25.0-wf]: https://github.com/kettle-dev/kettle-paths/actions/workflows/truffleruby-25.0.yml
 [🚎truby-33.0-wf]: https://github.com/kettle-dev/kettle-paths/actions/workflows/truffleruby-33.0.yml
 [🚎2-cov-wf]: https://github.com/kettle-dev/kettle-paths/actions/workflows/coverage.yml
 [🚎2-cov-wfi]: https://github.com/kettle-dev/kettle-paths/actions/workflows/coverage.yml/badge.svg
@@ -419,15 +409,8 @@ Thanks for RTFM. ☺️
 [💎ruby-3.4i]: https://img.shields.io/badge/Ruby-3.4-CC342D?style=for-the-badge&logo=ruby&logoColor=white
 [💎ruby-c-i]: https://img.shields.io/badge/Ruby-current-CC342D?style=for-the-badge&logo=ruby&logoColor=green
 [💎ruby-headi]: https://img.shields.io/badge/Ruby-HEAD-CC342D?style=for-the-badge&logo=ruby&logoColor=blue
-[💎truby-22.3i]: https://img.shields.io/badge/Truffle_Ruby-22.3-34BCB1?style=for-the-badge&logo=ruby&logoColor=pink
-[💎truby-23.1i]: https://img.shields.io/badge/Truffle_Ruby-23.1-34BCB1?style=for-the-badge&logo=ruby&logoColor=pink
-[💎truby-24.2i]: https://img.shields.io/badge/Truffle_Ruby-24.2-34BCB1?style=for-the-badge&logo=ruby&logoColor=pink
-[💎truby-25.0i]: https://img.shields.io/badge/Truffle_Ruby-25.0-34BCB1?style=for-the-badge&logo=ruby&logoColor=pink
 [💎truby-33.0i]: https://img.shields.io/badge/Truffle_Ruby-33.0-34BCB1?style=for-the-badge&logo=ruby&logoColor=pink
 [💎truby-c-i]: https://img.shields.io/badge/Truffle_Ruby-current-34BCB1?style=for-the-badge&logo=ruby&logoColor=green
-[💎jruby-9.2i]: https://img.shields.io/badge/JRuby-9.2-FBE742?style=for-the-badge&logo=ruby&logoColor=red
-[💎jruby-9.3i]: https://img.shields.io/badge/JRuby-9.3-FBE742?style=for-the-badge&logo=ruby&logoColor=red
-[💎jruby-9.4i]: https://img.shields.io/badge/JRuby-9.4-FBE742?style=for-the-badge&logo=ruby&logoColor=red
 [💎jruby-10.0i]: https://img.shields.io/badge/JRuby-10.0-FBE742?style=for-the-badge&logo=ruby&logoColor=red
 [💎jruby-c-i]: https://img.shields.io/badge/JRuby-current-FBE742?style=for-the-badge&logo=ruby&logoColor=green
 [💎jruby-headi]: https://img.shields.io/badge/JRuby-HEAD-FBE742?style=for-the-badge&logo=ruby&logoColor=blue
