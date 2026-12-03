@@ -3,8 +3,8 @@
     {
       "file": "CHANGELOG.md",
       "lines": [
-        82,
-        148
+        91,
+        157
       ]
     }
   ],
@@ -12,17 +12,8 @@
     {
       "file": "CHANGELOG.md",
       "lines": [
-        83,
-        149
-      ]
-    }
-  ],
-  "- dependencies (2)\n- documentation (1)": [
-    {
-      "file": "CHANGELOG.md",
-      "lines": [
-        31,
-        121
+        92,
+        158
       ]
     }
   ],
@@ -30,8 +21,8 @@
     {
       "file": "CHANGELOG.md",
       "lines": [
-        122,
-        153
+        131,
+        162
       ]
     }
   ],
