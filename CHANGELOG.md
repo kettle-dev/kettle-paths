@@ -20,6 +20,25 @@ Please file a bug if you notice a violation of semantic versioning.
 
 ### Added
 
+### Changed
+
+### Deprecated
+
+### Removed
+
+### Fixed
+
+### Security
+
+## [0.1.8] - 2026-12-03
+
+- TAG: [v0.1.8][0.1.8t]
+- COVERAGE: 96.15% -- 100/104 lines in 2 files
+- BRANCH COVERAGE: 82.50% -- 33/40 branches in 2 files
+- 90.91% documented
+
+### Added
+
 - kettle-jem-template-20261025-001 - Duel performance regression guards: the
   Perf workflow compares each pull request, each push to main, and, on a
   schedule, the last release, and `rake duel` compares local changes, with
@@ -48,17 +67,11 @@ Please file a bug if you notice a violation of semantic versioning.
   Windows) out of `.github/workflows/current.yml` into `.github/workflows/platforms.yml`
   (with `fail-fast: false`) so macOS runner starvation does not turn the Current MRI badge red.
 
-### Deprecated
-
 ### Removed
 
 - kettle-jem-template-20261203-005 - Removed retired Tidelift funding links
   and badges; `SECURITY.md` now directs vulnerability reports to GitHub Private
   Vulnerability Reporting.
-
-### Fixed
-
-### Security
 
 ## [0.1.7] - 2026-11-28
 
@@ -268,7 +281,9 @@ Please file a bug if you notice a violation of semantic versioning.
   legacy manual bundle install path, avoiding setup-time Bundler full-index
   failures against `gem.coop`.
 
-[Unreleased]: https://github.com/kettle-dev/kettle-paths/compare/v0.1.7...HEAD
+[Unreleased]: https://github.com/kettle-dev/kettle-paths/compare/v0.1.8...HEAD
+[0.1.8]: https://github.com/kettle-dev/kettle-paths/compare/v0.1.7...v0.1.8
+[0.1.8t]: https://github.com/kettle-dev/kettle-paths/releases/tag/v0.1.8
 [0.1.7]: https://github.com/kettle-dev/kettle-paths/compare/v0.1.6...v0.1.7
 [0.1.7t]: https://github.com/kettle-dev/kettle-paths/releases/tag/v0.1.7
 [0.1.6]: https://github.com/kettle-dev/kettle-paths/compare/v0.1.5...v0.1.6
