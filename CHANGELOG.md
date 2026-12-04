@@ -30,7 +30,7 @@ Please file a bug if you notice a violation of semantic versioning.
 
 ### Security
 
-## [0.1.8] - 2026-12-03
+## [0.1.8] - 2026-12-04
 
 - TAG: [v0.1.8][0.1.8t]
 - COVERAGE: 96.15% -- 100/104 lines in 2 files
