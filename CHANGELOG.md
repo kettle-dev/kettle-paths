@@ -22,13 +22,6 @@ Please file a bug if you notice a violation of semantic versioning.
 
 ### Changed
 
-- [kc] kettle-jem/template: updated 11 project files since the last release:
-  - dependencies (9)
-  - other (2)
-
-- kettle-jem-template-20261204-001 - Documented the `autoload` library-loading
-  convention and the `kettle-jem`-managed `version.rb` `require_relative` exception in `AGENTS.md`.
-
 ### Deprecated
 
 ### Removed
@@ -36,6 +29,22 @@ Please file a bug if you notice a violation of semantic versioning.
 ### Fixed
 
 ### Security
+
+## [0.1.9] - 2026-12-04
+
+- TAG: [v0.1.9][0.1.9t]
+- COVERAGE: 96.15% -- 100/104 lines in 2 files
+- BRANCH COVERAGE: 82.50% -- 33/40 branches in 2 files
+- 90.91% documented
+
+### Changed
+
+- [kc] kettle-jem/template: updated 11 project files since the last release:
+  - dependencies (9)
+  - other (2)
+
+- kettle-jem-template-20261204-001 - Documented the `autoload` library-loading
+  convention and the `kettle-jem`-managed `version.rb` `require_relative` exception in `AGENTS.md`.
 
 ## [0.1.8] - 2026-12-04
 
@@ -288,7 +297,9 @@ Please file a bug if you notice a violation of semantic versioning.
   legacy manual bundle install path, avoiding setup-time Bundler full-index
   failures against `gem.coop`.
 
-[Unreleased]: https://github.com/kettle-dev/kettle-paths/compare/v0.1.8...HEAD
+[Unreleased]: https://github.com/kettle-dev/kettle-paths/compare/v0.1.9...HEAD
+[0.1.9]: https://github.com/kettle-dev/kettle-paths/compare/v0.1.8...v0.1.9
+[0.1.9t]: https://github.com/kettle-dev/kettle-paths/releases/tag/v0.1.9
 [0.1.8]: https://github.com/kettle-dev/kettle-paths/compare/v0.1.7...v0.1.8
 [0.1.8t]: https://github.com/kettle-dev/kettle-paths/releases/tag/v0.1.8
 [0.1.7]: https://github.com/kettle-dev/kettle-paths/compare/v0.1.6...v0.1.7
