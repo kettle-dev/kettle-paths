@@ -22,16 +22,29 @@ Please file a bug if you notice a violation of semantic versioning.
 
 ### Changed
 
+### Deprecated
+
+### Removed
+
+### Fixed
+
+### Security
+
+## [0.1.12] - 2026-12-13
+
+- TAG: [v0.1.12][0.1.12t]
+- COVERAGE: 96.15% -- 100/104 lines in 2 files
+- BRANCH COVERAGE: 82.50% -- 33/40 branches in 2 files
+- 90.91% documented
+
+### Changed
+
 - [kc] kettle-jem/template: updated 13 project files since the last release:
   - dependencies (7)
   - documentation (2)
   - other (4)
 
 - kettle-jem-template-20261212-003 - Update the generated Discord notifier workflow to pin sarisia/actions-status-discord v1.17.0.
-
-### Deprecated
-
-### Removed
 
 ### Fixed
 
@@ -40,8 +53,6 @@ Please file a bug if you notice a violation of semantic versioning.
 - kettle-jem-template-20261212-005 - Generated `Appraisal.root.gemfile` now declares `gem "nomono"` outside the env-gated direct-sibling block (guarded by `!respond_to?(:generator_only)` and skipped below Ruby 3.2, nomono's own floor), so Bundler keeps nomono registry-locked in `Appraisal.root.gemfile.lock` across rewrites in every env while old-Ruby compatibility lanes can still bundle; previously the first plain-env `bundle` run dropped it and release bootstrap isolation failed with `Cannot isolate Gemfile bootstrap "nomono"`.
 
 - kettle-jem-template-20261212-006 - Generated `Appraisal.root.gemfile` loads `gemfiles/modular/templating.gemfile` under plain Bundler (`bundle check`/`install`/`update`) when `K_JEM_TEMPLATING=true` or `STRUCTUREDMERGE_DEV` is set, not only inside `generator_only`, so unreleased StructuredMerge siblings resolve outside Appraisal generation.
-
-### Security
 
 ## [0.1.11] - 2026-12-12
 
@@ -371,7 +382,9 @@ Please file a bug if you notice a violation of semantic versioning.
   legacy manual bundle install path, avoiding setup-time Bundler full-index
   failures against `gem.coop`.
 
-[Unreleased]: https://github.com/kettle-dev/kettle-paths/compare/v0.1.11...HEAD
+[Unreleased]: https://github.com/kettle-dev/kettle-paths/compare/v0.1.12...HEAD
+[0.1.12]: https://github.com/kettle-dev/kettle-paths/compare/v0.1.11...v0.1.12
+[0.1.12t]: https://github.com/kettle-dev/kettle-paths/releases/tag/v0.1.12
 [0.1.11]: https://github.com/kettle-dev/kettle-paths/compare/v0.1.10...v0.1.11
 [0.1.11t]: https://github.com/kettle-dev/kettle-paths/releases/tag/v0.1.11
 [0.1.10]: https://github.com/kettle-dev/kettle-paths/compare/v0.1.9...v0.1.10
